@@ -1,0 +1,11 @@
+{
+  "username": "youssefbouzid-pro",
+  "name": "Youssef Bouzid",
+  "wordmark": "YB-CLOUD",
+  "role": "Cloud & Infrastructure Engineer",
+  "location": "Nabeul, Tunisia",
+  "status": "Building cloud-native infrastructure and automation projects.",
+  "website": "https://www.linkedin.com/in/youssefbouzid/",
+  "photo": "assets/profile-source.png",
+  "skills": ["AWS", "OpenStack", "Terraform", "Kubernetes", "Ansible", "Linux"]
+}
