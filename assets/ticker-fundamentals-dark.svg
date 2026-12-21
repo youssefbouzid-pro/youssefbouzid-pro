@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Fundamentals for YSFB: 55 contributions on 21 active days, best day 11 on 5 March 2026, longest streak 4 days, 2 stars, 1 followers, on GitHub since 2026. Languages: HTML 43%, Java 23%, TypeScript 9%, HCL 8%, Python 7%. Monthly change in contributions shown for the last twelve months.">
+<style>
+.hdr{animation:rise .8s cubic-bezier(0.16, 1, 0.3, 1) both}
+.cell{animation:rise .7s cubic-bezier(0.16, 1, 0.3, 1) both}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow 1s cubic-bezier(0.16, 1, 0.3, 1) both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect width="1200" height="460" rx="14" fill="#0b0f17"/>
+<g class="hdr" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+  <text x="40" y="58" font-size="13" font-weight="700" letter-spacing="2" fill="#f2b632">FUNDAMENTALS · YSFB</text>
+  <text x="1160" y="58" text-anchor="end" font-size="11" letter-spacing="1" fill="#8892a6">@YOUSSEFBOUZID-PRO · LAST 12 MONTHS</text>
+  <line x1="40" y1="76" x2="1160" y2="76" stroke="#1c2432"/>
+  <text x="40" y="104" font-size="10.5" letter-spacing="1.4" fill="#8892a6">KEY STATISTICS</text>
+  <text x="600" y="104" font-size="10.5" letter-spacing="1.4" fill="#8892a6">SECTOR ALLOCATION · LANGUAGE SHARE</text>
+  <text x="600" y="338" font-size="10.5" letter-spacing="1.4" fill="#8892a6">MONTHLY CHANGE · CONTRIBUTIONS VS PRIOR MONTH, %</text>
+</g>
+<g class="cell" style="animation-delay:0.20s">
+  <rect x="40" y="120" width="250" height="72" rx="6" fill="#111722"/>
+  <text x="56" y="142" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.2" fill="#8892a6">VOLUME · 12M</text>
+  <text x="56" y="172" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#e8edf5">55</text>
+  <text x="274" y="172" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="11.5" fill="#8892a6">contributions</text>
+</g>
+<g class="cell" style="animation-delay:0.27s">
+  <rect x="302" y="120" width="250" height="72" rx="6" fill="#111722"/>
+  <text x="318" y="142" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.2" fill="#8892a6">SESSIONS</text>
+  <text x="318" y="172" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#e8edf5">21</text>
+  <text x="536" y="172" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="11.5" fill="#8892a6">active days</text>
+</g>
+<g class="cell" style="animation-delay:0.34s">
+  <rect x="40" y="202" width="250" height="72" rx="6" fill="#111722"/>
+  <text x="56" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.2" fill="#8892a6">BEST SESSION</text>
+  <text x="56" y="254" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#e8edf5">11</text>
+  <text x="274" y="254" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="11.5" fill="#8892a6">5 March 2026</text>
+</g>
+<g class="cell" style="animation-delay:0.41s">
+  <rect x="302" y="202" width="250" height="72" rx="6" fill="#111722"/>
+  <text x="318" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.2" fill="#8892a6">LONGEST RALLY</text>
+  <text x="318" y="254" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#e8edf5">4</text>
+  <text x="536" y="254" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="11.5" fill="#8892a6">days in a row</text>
+</g>
+<g class="cell" style="animation-delay:0.48s">
+  <rect x="40" y="284" width="250" height="72" rx="6" fill="#111722"/>
+  <text x="56" y="306" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.2" fill="#8892a6">MARKET CAP</text>
+  <text x="56" y="336" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#e8edf5">2</text>
+  <text x="274" y="336" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="11.5" fill="#8892a6">stars on public repos</text>
+</g>
+<g class="cell" style="animation-delay:0.55s">
+  <rect x="302" y="284" width="250" height="72" rx="6" fill="#111722"/>
+  <text x="318" y="306" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.2" fill="#8892a6">HOLDERS</text>
+  <text x="318" y="336" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#e8edf5">1</text>
+  <text x="536" y="336" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="11.5" fill="#8892a6">followers</text>
+</g>
+<g class="cell" style="animation-delay:0.62s">
+  <rect x="40" y="366" width="250" height="72" rx="6" fill="#111722"/>
+  <text x="56" y="388" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.2" fill="#8892a6">LISTED</text>
+  <text x="56" y="418" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#e8edf5">2026</text>
+  <text x="274" y="418" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="11.5" fill="#8892a6">joined GitHub</text>
+</g>
+<g class="cell" style="animation-delay:0.69s">
+  <rect x="302" y="366" width="250" height="72" rx="6" fill="#111722"/>
+  <text x="318" y="388" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.2" fill="#8892a6">AVG / SESSION</text>
+  <text x="318" y="418" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#e8edf5">2.6</text>
+  <text x="536" y="418" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="11.5" fill="#8892a6">per active day</text>
+</g>
+<text x="600" y="142" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf5">HTML</text>
+<rect x="716" y="131" width="324" height="12" rx="2" fill="#111722"/>
+<rect class="bar" style="animation-delay:0.50s" x="716" y="131" width="140.8" height="12" rx="2" fill="#f2b632" fill-opacity="1"/>
+<text x="1160" y="142" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e8edf5">43.4%</text>
+<text x="600" y="172" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf5">JAVA</text>
+<rect x="716" y="161" width="324" height="12" rx="2" fill="#111722"/>
+<rect class="bar" style="animation-delay:0.60s" x="716" y="161" width="73.2" height="12" rx="2" fill="#e8edf5" fill-opacity="0.48000000000000004"/>
+<text x="1160" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e8edf5">22.6%</text>
+<text x="600" y="202" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf5">TYPESCRIPT</text>
+<rect x="716" y="191" width="324" height="12" rx="2" fill="#111722"/>
+<rect class="bar" style="animation-delay:0.70s" x="716" y="191" width="28.5" height="12" rx="2" fill="#e8edf5" fill-opacity="0.41000000000000003"/>
+<text x="1160" y="202" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e8edf5">8.8%</text>
+<text x="600" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf5">HCL</text>
+<rect x="716" y="221" width="324" height="12" rx="2" fill="#111722"/>
+<rect class="bar" style="animation-delay:0.80s" x="716" y="221" width="26.7" height="12" rx="2" fill="#e8edf5" fill-opacity="0.34"/>
+<text x="1160" y="232" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e8edf5">8.2%</text>
+<text x="600" y="262" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf5">PYTHON</text>
+<rect x="716" y="251" width="324" height="12" rx="2" fill="#111722"/>
+<rect class="bar" style="animation-delay:0.90s" x="716" y="251" width="21.5" height="12" rx="2" fill="#e8edf5" fill-opacity="0.27"/>
+<text x="1160" y="262" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e8edf5">6.6%</text>
+<g class="cell" style="animation-delay:0.80s"><rect x="601" y="352" width="44.7" height="54" rx="3" fill="#8892a6" fill-opacity="0.08"/>
+<text x="623.3" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8892a6">JAN</text>
+<text x="623.3" y="394" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#8892a6">—</text></g>
+<g class="cell" style="animation-delay:0.85s"><rect x="647.7" y="352" width="44.7" height="54" rx="3" fill="#8892a6" fill-opacity="0.08"/>
+<text x="670" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8892a6">FEB</text>
+<text x="670" y="394" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#8892a6">—</text></g>
+<g class="cell" style="animation-delay:0.90s"><rect x="694.3" y="352" width="44.7" height="54" rx="3" fill="#2fbf9f" fill-opacity="0.3"/>
+<text x="716.7" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8892a6">MAR</text>
+<text x="716.7" y="394" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#2fbf9f">▲999</text></g>
+<g class="cell" style="animation-delay:0.95s"><rect x="741" y="352" width="44.7" height="54" rx="3" fill="#ef5f57" fill-opacity="0.3"/>
+<text x="763.3" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8892a6">APR</text>
+<text x="763.3" y="394" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#ef5f57">▼100</text></g>
+<g class="cell" style="animation-delay:1.00s"><rect x="787.7" y="352" width="44.7" height="54" rx="3" fill="#8892a6" fill-opacity="0.08"/>
+<text x="810" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8892a6">MAY</text>
+<text x="810" y="394" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#8892a6">—</text></g>
+<g class="cell" style="animation-delay:1.05s"><rect x="834.3" y="352" width="44.7" height="54" rx="3" fill="#ef5f57" fill-opacity="0.3"/>
+<text x="856.7" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8892a6">JUN</text>
+<text x="856.7" y="394" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#ef5f57">▼100</text></g>
+<g class="cell" style="animation-delay:1.10s"><rect x="881" y="352" width="44.7" height="54" rx="3" fill="#8892a6" fill-opacity="0.08"/>
+<text x="903.3" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8892a6">JUL</text>
+<text x="903.3" y="394" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#8892a6">—</text></g>
+<g class="cell" style="animation-delay:1.15s"><rect x="927.7" y="352" width="44.7" height="54" rx="3" fill="#8892a6" fill-opacity="0.08"/>
+<text x="950" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8892a6">AUG</text>
+<text x="950" y="394" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#8892a6">—</text></g>
+<g class="cell" style="animation-delay:1.20s"><rect x="974.3" y="352" width="44.7" height="54" rx="3" fill="#8892a6" fill-opacity="0.08"/>
+<text x="996.7" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8892a6">SEP</text>
+<text x="996.7" y="394" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#8892a6">—</text></g>
+<g class="cell" style="animation-delay:1.25s"><rect x="1021" y="352" width="44.7" height="54" rx="3" fill="#2fbf9f" fill-opacity="0.3"/>
+<text x="1043.3" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8892a6">OCT</text>
+<text x="1043.3" y="394" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#2fbf9f">▲150</text></g>
+<g class="cell" style="animation-delay:1.30s"><rect x="1067.7" y="352" width="44.7" height="54" rx="3" fill="#2fbf9f" fill-opacity="0.124"/>
+<text x="1090" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8892a6">NOV</text>
+<text x="1090" y="394" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#2fbf9f">▲20</text></g>
+<g class="cell" style="animation-delay:1.35s"><rect x="1114.3" y="352" width="44.7" height="54" rx="3" fill="#2fbf9f" fill-opacity="0.3"/>
+<text x="1136.7" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8892a6">DEC</text>
+<text x="1136.7" y="394" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#2fbf9f">▲100</text></g>
+</svg>
